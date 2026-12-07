@@ -1,0 +1,6 @@
+{
+  "name": "TOOTH HERO",
+  "description": "발달장애 청소년을 위한 VR 치과 히어로 서비스 POC 및 Gemini 안내 챗봇",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
